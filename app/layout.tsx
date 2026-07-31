@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pidilite ORB Assistant",
-  description: "Talk to the Pidilite ORB — a real-time voice assistant for everything Pidilite.",
+  title: "Tech Mahindra ORB Assistant",
+  description: "Talk to the Tech Mahindra ORB — a real-time voice assistant for everything Tech Mahindra.",
 };
 
 export default function RootLayout({
